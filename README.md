@@ -40,7 +40,7 @@ Later changes: commit and push to `main`; Pages redeploys in a minute or two. `.
 | App repository | `deniskorinsek/MamaMilkiva-App` (private) | not linked from the site; downloads go through Google Play, questions to the contact email |
 | Site URL | `https://deniskorinsek.github.io/mamamilkiva/` | canonical, hreflang, Open Graph, `sitemap.xml`, `robots.txt` |
 | Publisher and contact | Denis Korinsek, korinsekdenis+mamamilkiva@gmail.com | privacy pages |
-| Privacy policy effective date | 12 November 2026 | all 18 privacy pages (update it whenever the policy changes) |
+| Privacy policy effective date | 29 November 2026 (breast side added) | all 18 privacy pages (update it whenever the policy changes) |
 | Base path of the 404 page | `<base href="/mamamilkiva/">` | `404.html` |
 
 Moving to a custom domain: replace `https://deniskorinsek.github.io/mamamilkiva/` in all files (and in `privacy_policy_url` of every app language), add a `CNAME` file, and set the 404 base to `/`.
