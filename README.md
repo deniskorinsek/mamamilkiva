@@ -45,6 +45,22 @@ Later changes: commit and push to `main`; Pages redeploys in a minute or two. `.
 
 Moving to a custom domain: replace `https://deniskorinsek.github.io/mamamilkiva/` in all files (and in `privacy_policy_url` of every app language), add a `CNAME` file, and set the 404 base to `/`.
 
+## Search (SEO)
+
+- **Targets:** EN "breastfeeding tracker", "pumping tracker / pump log", "baby feeding tracker", "reminder to pump every 3 hours";
+  SL "aplikacija za dojenje", "črpanje mleka", "dnevnik hranjenja dojenčka", "opomnik za črpanje".
+- **Per landing page:** `<title>` ≤ 60 characters with the search phrase first and the brand last, meta description ≤ 160,
+  one H1 = search phrase (badge line) + tagline, headings that name the feature people search for, FAQ answers that state facts.
+- **JSON-LD** in the `<head>` of both landing pages: `WebSite`, `MobileApplication`, `WebPage` and `FAQPage`. The FAQ items must
+  match the visible FAQ word for word; regenerate both together. Add `offers` (price) only once the Play price is final.
+- **hreflang:** sl ↔ en with `x-default` = English (landing pages and privacy pages); `sitemap.xml` has the same sets, `lastmod`
+  dates and the screenshots as image entries. Update `lastmod` when a page changes.
+- **Search Console:** add the URL-prefix property `https://deniskorinsek.github.io/mamamilkiva/`, verify it with the HTML file or
+  meta tag Google offers (put it in this folder / the landing page `<head>`), then submit `sitemap.xml`. `robots.txt` here is not
+  read by crawlers, because the site is not at a domain root. Do the same in Bing Webmaster Tools.
+- Google shows a site name ("MamaMilkiva") only for a domain or subdomain, not for a folder like `/mamamilkiva/`; an own domain
+  or an organization site (`mamamilkiva.github.io`) would fix that.
+
 ## Google Play
 
 - Every store link points to `https://play.google.com/store/apps/details?id=si.mamamilkiva.app` (the `applicationId` from `app/build.gradle.kts`), with `&hl=sl` or `&hl=en`. The links work as soon as the store listing is live.

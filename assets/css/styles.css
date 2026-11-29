@@ -589,6 +589,10 @@ a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: from
   line-height: 1.04;
   letter-spacing: -.02em;
 }
+/* The H1 carries the search phrase (badge line) and the tagline. */
+.hero__title { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; }
+.hero__title .badge { font-family: var(--font-sans); letter-spacing: 0; text-wrap: wrap; }
+.hero__tagline { display: block; }
 .swash {
   position: relative;
   white-space: nowrap;
@@ -931,6 +935,7 @@ a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: from
   .mini-settings li { gap: 8px; padding: 9px 10px; font-size: 13px; }
 }
 @media (max-width: 340px) { .ring { display: none; } }
+@media (max-width: 340px) { .cta .h2 { font-size: 30px; line-height: 1.15; } }
 
 /* history demo (peach card) */
 .history-demo {

@@ -1,17 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://deniskorinsek.github.io/mamamilkiva/</loc>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="sl" href="https://deniskorinsek.github.io/mamamilkiva/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://deniskorinsek.github.io/mamamilkiva/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deniskorinsek.github.io/mamamilkiva/en/"/>
+    <image:image><image:loc>https://deniskorinsek.github.io/mamamilkiva/assets/img/screens/sl/home-786.webp</image:loc></image:image>
+    <image:image><image:loc>https://deniskorinsek.github.io/mamamilkiva/assets/img/screens/sl/editor-786.webp</image:loc></image:image>
+    <image:image><image:loc>https://deniskorinsek.github.io/mamamilkiva/assets/img/screens/sl/history-stats-786.webp</image:loc></image:image>
+    <image:image><image:loc>https://deniskorinsek.github.io/mamamilkiva/assets/img/screens/sl/history-days-786.webp</image:loc></image:image>
+    <image:image><image:loc>https://deniskorinsek.github.io/mamamilkiva/assets/img/screens/sl/settings-786.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://deniskorinsek.github.io/mamamilkiva/en/</loc>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="sl" href="https://deniskorinsek.github.io/mamamilkiva/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://deniskorinsek.github.io/mamamilkiva/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deniskorinsek.github.io/mamamilkiva/en/"/>
+    <image:image><image:loc>https://deniskorinsek.github.io/mamamilkiva/assets/img/screens/en/home-786.webp</image:loc></image:image>
+    <image:image><image:loc>https://deniskorinsek.github.io/mamamilkiva/assets/img/screens/en/editor-786.webp</image:loc></image:image>
+    <image:image><image:loc>https://deniskorinsek.github.io/mamamilkiva/assets/img/screens/en/history-stats-786.webp</image:loc></image:image>
+    <image:image><image:loc>https://deniskorinsek.github.io/mamamilkiva/assets/img/screens/en/history-days-786.webp</image:loc></image:image>
+    <image:image><image:loc>https://deniskorinsek.github.io/mamamilkiva/assets/img/screens/en/settings-786.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://deniskorinsek.github.io/mamamilkiva/zasebnost/</loc>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="sl" href="https://deniskorinsek.github.io/mamamilkiva/zasebnost/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://deniskorinsek.github.io/mamamilkiva/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="bs" href="https://deniskorinsek.github.io/mamamilkiva/bs/privacy/"/>
@@ -34,6 +49,7 @@
   </url>
   <url>
     <loc>https://deniskorinsek.github.io/mamamilkiva/en/privacy/</loc>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="sl" href="https://deniskorinsek.github.io/mamamilkiva/zasebnost/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://deniskorinsek.github.io/mamamilkiva/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="bs" href="https://deniskorinsek.github.io/mamamilkiva/bs/privacy/"/>
@@ -56,6 +72,7 @@
   </url>
   <url>
     <loc>https://deniskorinsek.github.io/mamamilkiva/bs/privacy/</loc>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="sl" href="https://deniskorinsek.github.io/mamamilkiva/zasebnost/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://deniskorinsek.github.io/mamamilkiva/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="bs" href="https://deniskorinsek.github.io/mamamilkiva/bs/privacy/"/>
@@ -78,6 +95,7 @@
   </url>
   <url>
     <loc>https://deniskorinsek.github.io/mamamilkiva/bg/privacy/</loc>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="sl" href="https://deniskorinsek.github.io/mamamilkiva/zasebnost/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://deniskorinsek.github.io/mamamilkiva/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="bs" href="https://deniskorinsek.github.io/mamamilkiva/bs/privacy/"/>
@@ -100,6 +118,7 @@
   </url>
   <url>
     <loc>https://deniskorinsek.github.io/mamamilkiva/cs/privacy/</loc>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="sl" href="https://deniskorinsek.github.io/mamamilkiva/zasebnost/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://deniskorinsek.github.io/mamamilkiva/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="bs" href="https://deniskorinsek.github.io/mamamilkiva/bs/privacy/"/>
@@ -122,6 +141,7 @@
   </url>
   <url>
     <loc>https://deniskorinsek.github.io/mamamilkiva/de/privacy/</loc>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="sl" href="https://deniskorinsek.github.io/mamamilkiva/zasebnost/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://deniskorinsek.github.io/mamamilkiva/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="bs" href="https://deniskorinsek.github.io/mamamilkiva/bs/privacy/"/>
@@ -144,6 +164,7 @@
   </url>
   <url>
     <loc>https://deniskorinsek.github.io/mamamilkiva/el/privacy/</loc>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="sl" href="https://deniskorinsek.github.io/mamamilkiva/zasebnost/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://deniskorinsek.github.io/mamamilkiva/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="bs" href="https://deniskorinsek.github.io/mamamilkiva/bs/privacy/"/>
@@ -166,6 +187,7 @@
   </url>
   <url>
     <loc>https://deniskorinsek.github.io/mamamilkiva/es/privacy/</loc>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="sl" href="https://deniskorinsek.github.io/mamamilkiva/zasebnost/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://deniskorinsek.github.io/mamamilkiva/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="bs" href="https://deniskorinsek.github.io/mamamilkiva/bs/privacy/"/>
@@ -188,6 +210,7 @@
   </url>
   <url>
     <loc>https://deniskorinsek.github.io/mamamilkiva/fr/privacy/</loc>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="sl" href="https://deniskorinsek.github.io/mamamilkiva/zasebnost/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://deniskorinsek.github.io/mamamilkiva/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="bs" href="https://deniskorinsek.github.io/mamamilkiva/bs/privacy/"/>
@@ -210,6 +233,7 @@
   </url>
   <url>
     <loc>https://deniskorinsek.github.io/mamamilkiva/hr/privacy/</loc>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="sl" href="https://deniskorinsek.github.io/mamamilkiva/zasebnost/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://deniskorinsek.github.io/mamamilkiva/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="bs" href="https://deniskorinsek.github.io/mamamilkiva/bs/privacy/"/>
@@ -232,6 +256,7 @@
   </url>
   <url>
     <loc>https://deniskorinsek.github.io/mamamilkiva/it/privacy/</loc>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="sl" href="https://deniskorinsek.github.io/mamamilkiva/zasebnost/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://deniskorinsek.github.io/mamamilkiva/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="bs" href="https://deniskorinsek.github.io/mamamilkiva/bs/privacy/"/>
@@ -254,6 +279,7 @@
   </url>
   <url>
     <loc>https://deniskorinsek.github.io/mamamilkiva/hu/privacy/</loc>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="sl" href="https://deniskorinsek.github.io/mamamilkiva/zasebnost/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://deniskorinsek.github.io/mamamilkiva/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="bs" href="https://deniskorinsek.github.io/mamamilkiva/bs/privacy/"/>
@@ -276,6 +302,7 @@
   </url>
   <url>
     <loc>https://deniskorinsek.github.io/mamamilkiva/pl/privacy/</loc>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="sl" href="https://deniskorinsek.github.io/mamamilkiva/zasebnost/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://deniskorinsek.github.io/mamamilkiva/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="bs" href="https://deniskorinsek.github.io/mamamilkiva/bs/privacy/"/>
@@ -298,6 +325,7 @@
   </url>
   <url>
     <loc>https://deniskorinsek.github.io/mamamilkiva/pt-br/privacy/</loc>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="sl" href="https://deniskorinsek.github.io/mamamilkiva/zasebnost/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://deniskorinsek.github.io/mamamilkiva/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="bs" href="https://deniskorinsek.github.io/mamamilkiva/bs/privacy/"/>
@@ -320,6 +348,7 @@
   </url>
   <url>
     <loc>https://deniskorinsek.github.io/mamamilkiva/ro/privacy/</loc>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="sl" href="https://deniskorinsek.github.io/mamamilkiva/zasebnost/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://deniskorinsek.github.io/mamamilkiva/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="bs" href="https://deniskorinsek.github.io/mamamilkiva/bs/privacy/"/>
@@ -342,6 +371,7 @@
   </url>
   <url>
     <loc>https://deniskorinsek.github.io/mamamilkiva/sk/privacy/</loc>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="sl" href="https://deniskorinsek.github.io/mamamilkiva/zasebnost/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://deniskorinsek.github.io/mamamilkiva/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="bs" href="https://deniskorinsek.github.io/mamamilkiva/bs/privacy/"/>
@@ -364,6 +394,7 @@
   </url>
   <url>
     <loc>https://deniskorinsek.github.io/mamamilkiva/sr/privacy/</loc>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="sl" href="https://deniskorinsek.github.io/mamamilkiva/zasebnost/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://deniskorinsek.github.io/mamamilkiva/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="bs" href="https://deniskorinsek.github.io/mamamilkiva/bs/privacy/"/>
@@ -386,6 +417,7 @@
   </url>
   <url>
     <loc>https://deniskorinsek.github.io/mamamilkiva/tr/privacy/</loc>
+    <lastmod>2026-11-15</lastmod>
     <xhtml:link rel="alternate" hreflang="sl" href="https://deniskorinsek.github.io/mamamilkiva/zasebnost/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://deniskorinsek.github.io/mamamilkiva/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="bs" href="https://deniskorinsek.github.io/mamamilkiva/bs/privacy/"/>
